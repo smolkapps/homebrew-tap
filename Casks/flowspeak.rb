@@ -1,6 +1,6 @@
 cask "flowspeak" do
-  version "1.2.1"
-  sha256 "7d9e92565067daf4c2ba861f14a0cda5affb304feff6a451237f254f6f43a6d0"
+  version "1.2.2"
+  sha256 "05381bd172c4932b52557cfad1a85b6ce5f499103a0e305a893987842bb04aac"
 
   url "https://github.com/smolkapps/flowspeak-releases/releases/download/v#{version}/FlowSpeak-#{version}-Universal.dmg"
   name "FlowSpeak"
