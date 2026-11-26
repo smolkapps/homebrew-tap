@@ -2,8 +2,7 @@ cask "flowspeak" do
   version "1.2.1"
   sha256 "7d9e92565067daf4c2ba861f14a0cda5affb304feff6a451237f254f6f43a6d0"
 
-  url "https://github.com/smolkapps/flowspeak-releases/releases/download/v#{version}/FlowSpeak-#{version}-Universal.dmg",
-      verified: "github.com/smolkapps/flowspeak-releases/"
+  url "https://github.com/smolkapps/flowspeak-releases/releases/download/v#{version}/FlowSpeak-#{version}-Universal.dmg"
   name "FlowSpeak"
   desc "Local push-to-talk Whisper voice dictation utility"
   homepage "https://smolkapps.com/flowspeak/"
