@@ -23,5 +23,5 @@ brew install --cask stackpin
 
 ## Notes
 
-- **StackPin:** ~2.6 MB notarized Universal macOS app (`arm64` + `x86_64`, macOS 13+); free single-window pinning or $10 one-time Pro Lifetime for unlimited Z-order stacks and Auto-Pin rules.
+- **StackPin:** ~2.7 MB notarized Universal macOS app (`arm64` + `x86_64`, macOS 13+); free single-window pinning or $10 one-time Pro Lifetime for unlimited Z-order stacks and Auto-Pin rules.
 - **FlowSpeak:** ~11 MB notarized Universal macOS app (`arm64` + `x86_64`) + ~141 MB default `ggml-base.en.bin` model (reuses existing compatible GGML weights already on disk).

@@ -1,6 +1,6 @@
 cask "stackpin" do
   version "1.0.0"
-  sha256 "56d1dcb0129b7b15bfd8a1f070a2cbf5ab5094e6b56cf387b15873b70d737d90"
+  sha256 "dee2859176622e059cc13328e1126170c552c256a808636f59d6e0bbf94e20a5"
 
   url "https://smolkapps.com/stackpin/downloads/StackPin-#{version}-Universal.dmg"
   name "StackPin"
@@ -16,13 +16,15 @@ cask "stackpin" do
 
   app "StackPin.app"
 
+  uninstall quit: "org.smolkin.stackpin"
+
   zap trash: [
     "~/Library/Application Support/StackPin",
     "~/Library/Preferences/org.smolkin.stackpin.plist",
   ]
 
   caveats <<~EOS
-    StackPin installs a ~2.6 MB Apple Developer ID signed and double-notarized
+    StackPin installs a ~2.7 MB Apple Developer ID signed and double-notarized
     Universal macOS app (Apple Silicon + Intel, macOS 13 Ventura+) that works
     without disabling System Integrity Protection (SIP).
 
