@@ -1,6 +1,6 @@
 cask "stackpin" do
-  version "1.0.0"
-  sha256 "dee2859176622e059cc13328e1126170c552c256a808636f59d6e0bbf94e20a5"
+  version "1.1.0"
+  sha256 "8776211861605897f8c777566343968bbdcb33cbbb822ba5ffef743b6466c176"
 
   url "https://smolkapps.com/stackpin/downloads/StackPin-#{version}-Universal.dmg"
   name "StackPin"
@@ -12,7 +12,7 @@ cask "stackpin" do
     regex(/"latest_version":\s*"(\d+(?:\.\d+)+)"/)
   end
 
-  depends_on macos: :ventura
+  depends_on macos: :monterey
 
   app "StackPin.app"
 
@@ -24,8 +24,8 @@ cask "stackpin" do
   ]
 
   caveats <<~EOS
-    StackPin installs a ~2.7 MB Apple Developer ID signed and double-notarized
-    Universal macOS app (Apple Silicon + Intel, macOS 13 Ventura+) that works
+    StackPin installs a ~2.9 MB Apple Developer ID signed and double-notarized
+    Universal macOS app (Apple Silicon + Intel, macOS 12.3 Monterey+) that works
     without disabling System Integrity Protection (SIP).
 
     Grant Screen Recording and Accessibility permissions on first launch so
