@@ -1,6 +1,6 @@
 cask "stackpin" do
-  version "1.2.0"
-  sha256 "7245ca0df7668542a66797d7e188e5ec7ff537849f070bcf28dc663873a631c4"
+  version "1.5.0"
+  sha256 "fc9c77da93142fdc6f41bb83250acdc35c01d208e756d553df8742472763144c"
 
   url "https://smolkapps.com/stackpin/downloads/StackPin-#{version}-Universal.dmg"
   name "StackPin"
@@ -24,7 +24,7 @@ cask "stackpin" do
   ]
 
   caveats <<~EOS
-    StackPin installs a ~1.5 MB Apple Developer ID signed and double-notarized
+    StackPin installs a ~2.3 MB Apple Developer ID signed and double-notarized
     Universal macOS app (Apple Silicon + Intel, macOS 12.3 Monterey+) that works
     without disabling System Integrity Protection (SIP).
 
