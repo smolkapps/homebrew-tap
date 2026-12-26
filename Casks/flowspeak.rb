@@ -1,10 +1,10 @@
 cask "flowspeak" do
-  version "1.2.2"
-  sha256 "05381bd172c4932b52557cfad1a85b6ce5f499103a0e305a893987842bb04aac"
+  version "1.4.0"
+  sha256 "8e7eda970b352f4b71a392c1ed21040b8e44931e68f9ad7f0083bac984bcd05f"
 
   url "https://github.com/smolkapps/flowspeak-releases/releases/download/v#{version}/FlowSpeak-#{version}-Universal.dmg"
   name "FlowSpeak"
-  desc "Local push-to-talk Whisper voice dictation utility"
+  desc "Dictation that runs on your own computer"
   homepage "https://smolkapps.com/flowspeak/"
 
   livecheck do
@@ -23,12 +23,11 @@ cask "flowspeak" do
   ]
 
   caveats <<~EOS
-    FlowSpeak installs a ~11 MB Universal app binary and runs Whisper models locally on-device
-    (141 MB default ggml-base.en.bin model, or larger multilingual GGML models for 99 languages).
-    Existing Whisper GGML .bin weights on disk (~/.cache/whisper.cpp, MacWhisper, SuperWhisper,
-    VoiceInk, Spokenly, or custom folders in Models & Engine) are detected and reused automatically.
+    FlowSpeak takes about 45 MB and downloads a 141 MB speech model the first time you
+    open it. If you already have a Whisper model in a common folder, it can use that instead.
 
-    Grant Microphone and Accessibility permissions on first launch so Hold-Ctrl push-to-talk
-    works across apps.
+    On first launch, allow Microphone and Accessibility. Then hold Ctrl and talk.
+
+    The first 25 dictations are free: https://smolkapps.com/flowspeak/#pricing
   EOS
 end
