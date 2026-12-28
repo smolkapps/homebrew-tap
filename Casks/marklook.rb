@@ -1,11 +1,11 @@
 cask "marklook" do
-  version "1.0.0"
-  sha256 "383992d335b4c0da2e997a82140c24539208168c19689751d24725af5065e53c"
+  version "1.1.0"
+  sha256 "0ac121e96cdc3da7b284e7f9af9f53503b44aad9ef231d516527639c892f35f6"
 
   url "https://github.com/smolkapps/marklook/releases/download/v#{version}/MarkLook-#{version}.dmg"
   name "MarkLook"
   desc "Fast native Quick Look preview and thumbnail extensions for Markdown"
-  homepage "https://github.com/smolkapps/marklook"
+  homepage "https://smolkapps.com/marklook/"
 
   livecheck do
     url :url
@@ -27,7 +27,7 @@ cask "marklook" do
   ]
 
   caveats <<~EOS
-    MarkLook installs a ~3.2 MB Apple Developer ID signed and notarized Universal
+    MarkLook installs a 3.4 MiB Apple Developer ID signed and notarized Universal
     macOS app (Apple Silicon + Intel, macOS 14.0 Sonoma+) containing both
     MarkLookPreview.appex and MarkLookThumbnail.appex.
 
