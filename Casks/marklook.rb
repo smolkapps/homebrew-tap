@@ -1,6 +1,6 @@
 cask "marklook" do
-  version "1.1.5"
-  sha256 "e4113d5ec057d51b0ada7ce4f2dc9edf43ad48c7128cc299cbe8e05b2693ea24"
+  version "1.1.6"
+  sha256 "2beb75fefd398f00d969b8bc5e40870fdd64236542738ab53ca89d352dd013a3"
 
   url "https://github.com/smolkapps/marklook/releases/download/v#{version}/MarkLook-#{version}.dmg"
   name "MarkLook"
