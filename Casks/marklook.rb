@@ -1,6 +1,6 @@
 cask "marklook" do
-  version "1.1.0"
-  sha256 "0ac121e96cdc3da7b284e7f9af9f53503b44aad9ef231d516527639c892f35f6"
+  version "1.1.1"
+  sha256 "c73cdb10a017dfd07124c011a15bffdacf191c7609b821a4999ef2d227571b4e"
 
   url "https://github.com/smolkapps/marklook/releases/download/v#{version}/MarkLook-#{version}.dmg"
   name "MarkLook"
@@ -27,9 +27,10 @@ cask "marklook" do
   ]
 
   caveats <<~EOS
-    MarkLook installs a 3.4 MiB Apple Developer ID signed and notarized Universal
-    macOS app (Apple Silicon + Intel, macOS 14.0 Sonoma+) containing both
-    MarkLookPreview.appex and MarkLookThumbnail.appex.
+    MarkLook installs an Apple Developer ID signed and double-notarized Universal
+    macOS app (3.5 MiB DMG download, ~10.2 MiB installed; Apple Silicon + Intel,
+    macOS 14.0 Sonoma+) containing MarkLookPreview.appex, MarkLookThumbnail.appex,
+    and marklook-cli.
 
     Open MarkLook.app once after installation so macOS registers the Quick Look
     Preview and Finder Thumbnail extensions. If another Markdown Quick Look
