@@ -1,6 +1,6 @@
 cask "marklook" do
-  version "1.1.3"
-  sha256 "1dbd850f878ee12fbce0c45956d3a06bd449066eb6ed4f015c5852751f37e9cb"
+  version "1.1.4"
+  sha256 "5bce1d3f280904dd7ce3818facd7b4d6d56e8b68d7a8edfb0b5ef7587744b712"
 
   url "https://github.com/smolkapps/marklook/releases/download/v#{version}/MarkLook-#{version}.dmg"
   name "MarkLook"
@@ -28,7 +28,7 @@ cask "marklook" do
 
   caveats <<~EOS
     MarkLook installs an Apple Developer ID signed and double-notarized Universal
-    macOS app (3.5 MiB DMG download, ~10.2 MiB installed; Apple Silicon + Intel,
+    macOS app (3.5 MiB DMG download, ~10.4 MiB installed; Apple Silicon + Intel,
     macOS 14.0 Sonoma+) containing MarkLookPreview.appex, MarkLookThumbnail.appex,
     and marklook-cli.
 
