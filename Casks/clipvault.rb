@@ -1,6 +1,6 @@
 cask "clipvault" do
-  version "2.0.0"
-  sha256 "6a03c71a02752422e65df81d668695328fec26119f5f0fb1b81442de33ad20f7"
+  version "2.0.1"
+  sha256 "4e03923f62b9b457884adea7c691d8bb2c1019b1235899788da4a4dd3f33abef"
 
   url "https://smolkapps.com/clipvault/downloads/ClipVault-#{version}.dmg"
   name "ClipVault"
