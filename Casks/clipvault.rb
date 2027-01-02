@@ -1,6 +1,6 @@
 cask "clipvault" do
-  version "2.0.1"
-  sha256 "4e03923f62b9b457884adea7c691d8bb2c1019b1235899788da4a4dd3f33abef"
+  version "2.1.0"
+  sha256 "4962d28ffec9a1215e655d22041967a3fdfc424af3b8e9c1712a1fead37e63c7"
 
   url "https://smolkapps.com/clipvault/downloads/ClipVault-#{version}.dmg"
   name "ClipVault"
@@ -22,7 +22,7 @@ cask "clipvault" do
   ]
 
   caveats <<~EOS
-    ClipVault installs a ~6.2 MB notarized Universal app (Apple Silicon + Intel, macOS 12+).
+    ClipVault installs a ~7.0 MB notarized Universal app (Apple Silicon + Intel, macOS 12+).
     All captured items, previews, OCR text, and thumbnails are encrypted with ChaCha20-Poly1305
     using a vault key stored in your macOS Keychain.
 
